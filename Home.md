@@ -1,1 +1,1 @@
-![raven_corrector](https://disk.yandex.ru/i/OhuReiaMDaAvWg)
+![](https://disk.yandex.ru/i/OhuReiaMDaAvWg)
